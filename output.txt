@@ -1,0 +1,8 @@
+--- Regression Results ---
+Linear Regression R2: 0.8124
+Polynomial Regression (Degree 2) R2: 0.8156
+
+--- Classification Results (Breast Cancer Dataset) ---
+Logistic Regression Accuracy: 0.9737
+kNN (k=5) Accuracy: 0.9474
+SVM (RBF) Accuracy: 0.9825
